@@ -1,3 +1,7 @@
+// Initialize Vercel Analytics
+import { inject } from '@vercel/analytics';
+inject();
+
 const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const menuButton = document.querySelector('.menu-button');
 const nav = document.querySelector('.site-nav');
